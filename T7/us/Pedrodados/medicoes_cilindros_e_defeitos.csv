@@ -1,0 +1,18 @@
+# T7 - Ultra-sons: Medições com Craveira e Defeitos do Fantoma
+# -------------------------------------------------------------
+# 1. Comprimentos dos Cilindros de Acrílico (Craveira)
+# Cilindro, Comprimento_cm, Incerteza_cm
+C1,1.90,0.05
+C2,4.00,0.05
+C3,8.00,0.05
+
+# 2. Velocidade de Propagação e Tempo de Atraso (Time Shift) obtidos
+# Frequencia, Velocidade_m_s, Incerteza_v_m_s, Tempo_Atraso_us, Incerteza_tatr_us
+1MHz,2710.0,6.2,1.64,0.09
+2MHz,2715.2,10.6,0.64,0.15
+
+# 3. Posição dos Defeitos / Buracos no Fantoma Paralelipipédico (mm)
+# Medição, Buraco_1_mm, Buraco_2_mm, Buraco_3_mm
+Craveira,13.9,22.3,30.4
+Sonda_1MHz,16.8,25.2,33.6
+Sonda_2MHz,14.3,22.4,30.8
